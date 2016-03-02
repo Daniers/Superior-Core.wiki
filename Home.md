@@ -1,0 +1,1 @@
+Wiki Superior Core.
